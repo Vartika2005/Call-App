@@ -1,11 +1,5 @@
-//new card create knre hai, data local storage mein save karna hai
-//local storage se hi cards ko show krna h
-//buttons ko handle krna h
-//filters ko handle krna h
 
 // ALL VARIABLES AND DOC SELECTIONS
-
-
 
 let addNote = document.querySelector("#add-note");
 let formContainer = document.querySelector(".form-container");
@@ -211,3 +205,4 @@ downBtn.addEventListener("click", function () {
     updateStack();
   }
 });
+
